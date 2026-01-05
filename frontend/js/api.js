@@ -1,1 +1,1 @@
-const API_URL = "http://localhost:5000/api/blogs";
+const API_URL = "https://blogify-fullstack-th80.onrender.com/api/blogs";
