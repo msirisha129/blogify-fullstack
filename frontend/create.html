@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Create Blog</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <h2>📝 Blogify</h2>
+  <div>
+    <a href="index.html">Home</a>
+  </div>
+</nav>
+
+<div class="write-box">
+  <input id="title" type="text" placeholder="Blog Title" />
+
+  <textarea id="content" placeholder="Write your blog..."></textarea>
+
+  <input id="author" type="text" placeholder="Author Name" />
+  <input id="imageUrl" type="text" placeholder="Image URL (optional)" />
+
+  <button onclick="createBlog()">Publish</button>
+</div>
+
+
+<script src="js/api.js"></script>
+<script src="js/create.js"></script>
+</body>
+</html>

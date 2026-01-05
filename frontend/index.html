@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Blogify</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h2>📝 Blogify</h2>
+
+  <div class="nav-links">
+    <a href="index.html" class="nav-btn nav-active">Home</a>
+
+    <a href="create.html" class="nav-btn write-btn">Write</a>
+
+  </div>
+
+  <div id="auth-area"></div>
+</nav>
+
+
+<section class="hero">
+  <h1>Welcome to Blogify</h1>
+  <p>Thoughts, stories, and ideas from my full-stack journey.</p>
+</section>
+
+<section class="blogs" id="blogs">
+  <p style="text-align:center">Loading blogs...</p>
+</section>
+
+<script src="./js/api.js"></script>
+<script src="./js/home.js"></script>
+<script src="./js/auth-ui.js"></script>
+
+</body>
+</html>
