@@ -17,7 +17,7 @@ function createBlog() {
     return;
   }
 
-  fetch("http://localhost:5000/api/blogs", {
+  fetch("https://blogify-fullstack-th80.onrender.com/api/blogs", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
