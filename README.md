@@ -12,27 +12,47 @@ https://blogify-fullstack-gamma.vercel.app
 
 Backend API (Render):  
 https://blogify-fullstack-th80.onrender.com
+- Note: Backend is hosted on Render free tier, so first request may take a few seconds due to cold start.
+---
+
+##  Tech Stack
+- Frontend: HTML, CSS, JavaScript
+- Backend: Node.js, Express.js
+- Database: MongoDB
+- Authentication: JWT
+- Deployment: Vercel (Frontend), Render (Backend)
+
+
+---
+## How to Run Locally
+
+### 1️⃣ Clone the Repository
+- git clone https://github.com/msirisha129/blogify-fullstack.git
+- cd blogify-fullstack
+### 2️⃣ Backend Setup
+- cd backend
+- npm install
+- Create a .env file inside backend folder:
+- PORT=5000
+- MONGO_URI=your_mongodb_connection_string
+- JWT_SECRET=your_secret_key
+- Run Backend: npm start
+- Backend will run on: http://localhost:5000
 
 ---
 
-## 🛠️ Tech Stack
 
-**Frontend**
-- HTML5
-- CSS3 (Dark UI)
-- JavaScript (Vanilla JS)
-- Deployed on **Vercel**
-
-**Backend**
-- Node.js
-- Express.js
-- MongoDB Atlas
-- JWT Authentication
-- Deployed on **Render**
-
+### 3️⃣ Frontend Setup
+- cd frontend
+- Update API URLs in frontend files: http://localhost:5000
+- Open index.html in browser
 ---
-
-## ✨ Features
+## Authentication Flow
+- Users must login to publish blogs
+- Visitors can read blogs without login
+- JWT is used for secure authentication
+---
+##  Features
 
 - User authentication (Login & Logout)
 - Create, read, update, and delete blogs
@@ -63,19 +83,9 @@ blogify-fullstack/
 │
 └── README.md
 
-
 ---
 
-## ⚙️ Environment Variables
-
-- Backend requires the following environment variables:
-- MONGO_URI=your_mongodb_connection_string
-- JWT_SECRET=your_secret_key
-- PORT=5000
-
----
-
-## 🧠 Learning Outcomes
+##  Learning Outcomes
 
 - Built a real-world full-stack application
 - Understood frontend-backend integration
@@ -84,10 +94,15 @@ blogify-fullstack/
 - Improved debugging and problem-solving skills
 
 ---
+## Future Enhancements
+- Comments on blogs
+- Like system
+- Admin dashboard
+---
 
 ## 👩‍💻 Author
 
-**Sirisha**  
+**M Shirisha**  
 IT Student | Aspiring Full-Stack Developer  
 📧 msirisha454@gmail.com
 
